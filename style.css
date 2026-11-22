@@ -152,14 +152,14 @@ a {
 /* 6. Project cards */
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: 1fr;
+    gap: 30px;
     margin-top: 40px;
 }
 
 .project-card {
     min-height: 280px;
-    padding: 24px;
+    padding: 30px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -195,14 +195,15 @@ a {
 }
 
 .project-card h3 {
-    font-size: 24px;
-    margin: auto 0 8px;
+    font-size: 28px;
+    margin: 20px 0 8px;
 }
 
 .project-card p {
-    font-size: 13px;
-    line-height: 1.7;
-    margin-bottom: 0;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0 0 18px;
+    max-width: 850px;
 }
 
 .reflection-image {
@@ -214,6 +215,24 @@ a {
     margin: 12px 0;
     background-color: #FFFFFF;
     border: 1px solid rgba(0, 0, 0, 0.15);
+}
+.reflection-references {
+    width: 100%;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.reflection-references h4 {
+    font-size: 20px;
+    margin: 0 0 12px;
+}
+
+.reflection-references p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
 }
 
 /* 7. Contact and footer */
