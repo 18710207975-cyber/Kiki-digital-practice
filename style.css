@@ -176,7 +176,7 @@ a {
 
 .card-orange {
     background-color: #f69846c1;
-    color: #FFFFFF;
+    color: #24241F;
 }
 
 .card-lilac {
@@ -208,14 +208,38 @@ a {
 
 .reflection-image {
     display: block;
-    width: 85%;
+    width: 100%;
+    max-width: 1000px;
     height: auto;
-    max-height: 220px;
-    object-fit: contain;
-    margin: 12px 0;
+    margin: 24px auto 12px;
     background-color: #FFFFFF;
     border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
 }
+
+
+/* Reflection figures and image captions */
+
+.reflection-figure {
+    width: 100%;
+    max-width: 1000px;
+    margin: 24px auto;
+}
+
+.image-caption {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 28px;
+    padding: 12px 16px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #333333;
+    background-color: rgba(255, 255, 255, 0.45);
+    border-left: 3px solid #555555;
+    text-align: left;
+}
+
 .reflection-references {
     width: 100%;
     margin-top: 24px;
@@ -229,9 +253,9 @@ a {
 }
 
 .reflection-references p {
-    font-size: 15px;
-    line-height: 1.7;
-    margin-bottom: 10px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 12px;
     overflow-wrap: anywhere;
 }
 
@@ -307,5 +331,34 @@ a {
     .footer {
         padding: 22px 6%;
         flex-wrap: wrap;
+    }
+}
+
+
+/* Improved readability on mobile devices */
+
+@media (max-width: 700px) {
+
+    .project-card {
+        padding: 20px;
+    }
+
+    .project-card p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .reflection-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .image-caption {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .reflection-references p {
+        font-size: 15px;
     }
 }
